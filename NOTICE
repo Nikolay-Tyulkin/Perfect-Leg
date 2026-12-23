@@ -1,0 +1,31 @@
+Perfect Leg
+Copyright (c) 2026 Nikolay Tyulkin
+https://github.com/Nikolay-Tyulkin/Perfect-Leg
+
+Hardware
+--------
+Licensed under CERN-OHL-W v2 (CERN-OHL-W-2.0).
+The hardware design and products are provided as is, without express or
+implied warranties, to the extent permitted by law. See sections 4 and 6
+of LICENSES/CERN-OHL-W-2.0.txt for source delivery and warranty terms.
+
+Hardware change record
+----------------------
+2026-12-23  Nikolay Tyulkin
+    Initial release under CERN-OHL-W v2 of the left and right legs,
+    test stand and assembly tools.
+
+When distributing modified design files, retain applicable notices and
+record the date and a brief description of your changes (section 3.3).
+
+Documentation and media
+-----------------------
+Suggested credit for an unmodified work
+
+    Perfect Leg, Copyright (c) 2026 Nikolay Tyulkin
+    https://github.com/Nikolay-Tyulkin/Perfect-Leg
+    CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+When sharing a modified work, indicate what you changed and keep any
+previous change notices. See sections 3 and 5 of LICENSES/CC-BY-SA-4.0.txt
+for attribution, ShareAlike and warranty terms.

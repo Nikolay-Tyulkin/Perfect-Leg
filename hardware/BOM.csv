@@ -1,0 +1,40 @@
+﻿Type,Part,Specification or ID,Left,Right,Pair,Stand only,Tools only,Pair + stand + tools,Plate,STL,Notes,Price USD,Pack size,Unit,Used per leg,Cost per leg USD,Supplier,Price source,Pricing notes
+Consumable,Dyneema cord,Ø0.35 mm × 200 mm per strand,2,2,4,0,0,4,,,"400 mm per leg (two 200 mm strands), 800 mm per pair.",15.99,114,m,0.4,0.06,SpiderWire,https://www.spiderwire.com/products/stealth-translucent-filler-spool,"SCS50T-125, 50 lb / 125 yd. Budget uses the upper end of the manufacturer price range."
+Hardware,Pawl compression spring,Ø5.5 × 17 mm,1,1,2,0,0,2,,,Fits ICR-009 ratchet pawl,1.99,5,pcs,1,0.40,Kaidomain,https://kaidomain.com/Flashlight-DIY-and-Tools/S031220-5_5mm-D-x-17mm-H-Phosphor-Bronze-Spring-5pcs?limit=100&order=ASC&sort=rating,S031220. Check the return force and compressed height. Ships internationally.
+Hardware,Servo,FEETECH SCS0009,3,3,6,0,0,6,,,Set each servo to 511 ticks before fitting its horn. Position hold recommended.,9.00,1,pcs,3,27.00,Seeed Studio,https://www.seeedstudio.com/Feetech-SCS0009-Servo-p-6535.html,"SKU 100067882. Price per servo, before shipping and duties. Check US warehouse availability."
+Hardware,Round servo horn,"Ø18 × 4.1 mm, cycle in CAD",3,3,6,0,0,6,,,Check servo kit,0.00,1,pcs,3,0.00,Seeed Studio,https://www.seeedstudio.com/Feetech-SCS0009-Servo-p-6535.html,Assumed in the SCS0009 kit. Check for the round 20T horn and verify dimensions.
+Hardware,Ball bearing,"4668K256, 20 × 27 × 4 mm",3,3,6,0,0,6,,,,2.00,1,pcs,3,6.00,Avid RC,https://www.avidrc.com/product/p/753/20x27x4-Metal,"6704ZZ, 20 x 27 x 4 mm."
+Hardware,Shielded bearing,"623ZZ, 3 × 10 × 4 mm",2,2,4,0,0,4,,,,1.00,1,pcs,2,2.00,Avid RC,https://www.avidrc.com/product/p/358/3x10x4-Metal,"623ZZ, 3 x 10 x 4 mm."
+Hardware,M3 washer,Ø6.9 × 0.6 mm,2,2,4,0,0,4,,,,0.05,1,pcs,2,0.10,Bolt Depot,https://boltdepot.com/Product-Details?product=4524,Price reference only. #4524 is 7 mm OD and 0.45-0.55 mm thick. Verify pivot and clamp clearance.
+Hardware,Heat-set insert,"M3, Ø4.1 × 4.1 mm",20,20,40,0,4,44,,,Distinct positions,5.95,50,pcs,20,2.38,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4255/10244656,Price reference only. Adafruit 4255 is 4.2 mm OD x 4.0 mm. Test on a scrap print.
+Hardware,Low-head Phillips screw,"M3 × 4 mm, Ø6 × 0.6 mm head",15,15,30,0,4,34,,,Flat bearing surface,4.95,50,pcs,15,1.49,Electronic Goldmine,https://theelectronicgoldmine.com/collections/all/products/g23802,Price reference only. G23802 has a 5.15 x 0.5 mm head. Check seating. Store minimum $15.
+Hardware,Low-head Phillips screw,"M3 × 8 mm, Ø6 × 0.6 mm head",1,1,2,0,0,2,,,Flat bearing surface,5.00,50,pcs,1,0.10,TechSpare Warehouse,https://techsparewarehouse.com/pages/screw-sizes/m3x8mm,Price reference only. Choose the Phillips wafer head. Verify 6 x 0.6 mm and a flat underside.
+Hardware,Pan-head screw,"M3 × 5 mm, DIN 7985 H",1,1,2,0,0,2,,,,0.08,1,pcs,1,0.08,Bolt Depot,https://boltdepot.com/Product-Details?product=17865,
+Hardware,Thin hex nut,"M3, ISO 4035",1,1,2,1,0,3,,,,0.07,1,pcs,1,0.07,Bolt Depot,https://boltdepot.com/Product-Details?product=18060,
+Hardware,Servo center screw,M2 × 5 mm,3,3,6,0,0,6,,,Check servo kit,0.08,1,pcs,3,0.24,Bolt Depot,https://boltdepot.com/Product-Details?product=17847,Priced separately. Check supplied screw length.
+Hardware,Machine screw,M2 × 8 mm,6,6,12,0,0,12,,,"Metric thread, flat tip",0.08,1,pcs,6,0.48,Bolt Depot,https://boltdepot.com/Product-Details?product=17849,
+Hardware,Self-tapping screw,Approx. Ø2 × 8 mm,6,6,12,0,0,12,,,"Pointed tip, check size and servo kit",0.00,1,pcs,6,0.00,Seeed Studio,https://www.seeedstudio.com/Feetech-SCS0009-Servo-p-6535.html,Assumed in the SCS0009 kit. Check the length and pointed tips.
+Hardware,Linear guide rail,"MGN12, 200 mm",0,0,0,1,0,1,,,,16.95,1,kit,0,0.00,Harfington,https://www.harfington.com/products/p-1738159,Stand only. Example kit with two blocks. Check hole spacing.
+Hardware,Carriage,MGN12HM,0,0,0,1,0,1,,,,0.00,1,pcs,0,0.00,Harfington,https://www.harfington.com/products/p-1738159,Stand only. Use one block from the rail kit. Check the MGN12HM mounting pattern.
+Hardware,Pan-head screw,"M3 × 6 mm, DIN 7985 H",0,0,0,8,0,8,,,,0.08,1,pcs,0,0.00,Bolt Depot,https://boltdepot.com/Product-Details?product=17866,Stand only.
+Hardware,Pan-head screw,"M3 × 20 mm, DIN 7985 H",0,0,0,1,0,1,,,,0.09,1,pcs,0,0.00,Bolt Depot,https://boltdepot.com/Product-Details?product=17872,Stand only.
+Consumable,PLA Matte,"88.34 g per leg, plates 1 and 2 only",1,1,2,0,0,2,1 + 2,,Filament allowance per leg. Excludes tools and stand.,22.99,1000,g,88.34,2.03,3D Universe,https://shop3duniverse.com/products/bambu-lab-pla-matte-1-75mm-1kg,"Bambu Lab PLA Matte. Average per leg on plates 1 and 2, including supports and wipe tower."
+Print,Hip,ICR-001 L,1,0,1,0,0,1,1,ICR-001-3D - Hip L.stl,,,,,,,,,
+Print,Hip,ICR-001 R,0,1,1,0,0,1,1,ICR-001-3D - Hip R.stl,,,,,,,,,
+Print,Shin,ICR-003,1,1,2,0,0,2,1,ICR-003-3D - Shin.stl,,,,,,,,,
+Print,Motor pulley,ICR-004,1,1,2,0,0,2,1,ICR-004-3D - Motor tandon cycle.stl,,,,,,,,,
+Print,Hip joint,ICR-007,2,2,4,0,0,4,2,ICR-007-3D - Hip joint.stl,,,,,,,,,
+Print,Ratchet wheel,ICR-008,1,1,2,0,0,2,1,ICR-008-3D - Ratchet circle.stl,,,,,,,,,
+Print,Ratchet pawl,ICR-009,1,1,2,0,0,2,1,ICR-009-3D - Ratchet dog.stl,,,,,,,,,
+Print,Shin cover,ICR-010,1,1,2,0,0,2,2,ICR-010-3D Shin case.stl,,,,,,,,,
+Print,Hip cover,ICR-011 L,1,0,1,0,0,1,2,ICR-011-3D - Hip case L.stl,,,,,,,,,
+Print,Hip cover,ICR-011 R,0,1,1,0,0,1,2,ICR-011-3D - Hip case R.stl,,,,,,,,,
+Print,Hip rotation indicator,ICR-012,1,1,2,0,0,2,1,ICR-012-3D - Hip rotate indicator.stl,,,,,,,,,
+Print,Upper joint (Thurl joint),ICR-013 L,1,0,1,0,0,1,2,ICR-013-3D - Thurl joint L.stl,,,,,,,,,
+Print,Upper joint (Thurl joint),ICR-013 R,0,1,1,0,0,1,2,ICR-013-3D - Thurl joint R.stl,,,,,,,,,
+Print,Upper housing (Thurl),ICR-014 R,0,1,1,0,0,1,2,ICR-014-3D - Thurl R.stl,,,,,,,,,
+Print,Upper housing (Thurl),ICR-015 L,1,0,1,0,0,1,2,ICR-015-3D - Thurl L.stl,,,,,,,,,
+Print,Test stand base,ICR-100,0,0,0,1,0,1,3,ICR-100-3D - Tets stand base.stl,,,,,,,,,
+Print,Leg holder,ICR-101,0,0,0,1,0,1,3,ICR-101-3D - Leg holder.stl,,,,,,,,,
+Print,Holding fixture,ICR-102,0,0,0,0,1,1,3,ICR-102-3D - Assembling tool.stl,,,,,,,,,
+Print,Tension tool,ICR-103,0,0,0,0,1,1,3,ICR-103-3D - Tension tool.stl,,,,,,,,,

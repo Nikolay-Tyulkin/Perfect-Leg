@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 412" width="920" height="412" role="img" aria-labelledby="title desc">
+  <title id="title">Dyneema routing, viewed from the ratchet slot</title>
+  <desc id="desc">Follow both strands from right to left. They pass under the washer and cross before the knee. Each wraps once around the knee pulley and once around the motor pulley. Blue A uses the upper grooves and ends at the lower holes. Red B uses the lower grooves and ends at the upper holes. Each tail ties back to its own strand with a double knot at the motor pulley.</desc>
+  <style>
+    text {font-family:Arial,sans-serif;font-size:18px;fill:#21384a}
+    .label {font-weight:bold}
+    .a,.b {fill:none;stroke:#006bd9;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+    .b {stroke:#d9322b}
+    .body {fill:#efdbb8;stroke:#977e5b;stroke-width:2}
+    .steel {fill:#d7e0e7;stroke:#64798a;stroke-width:2}
+  </style>
+  <rect width="920" height="412" rx="12" fill="#f3f6f9"/>
+  <g text-anchor="middle" class="label">
+    <text x="112" y="35">Motor pulley</text>
+    <text x="478" y="35">Knee</text>
+    <text x="698" y="35">Clamp</text>
+    <text x="839" y="35">Drum</text>
+  </g>
+  <path d="M112 78H839a44 44 0 0 1 0 88H112Z" fill="#fff8ea" stroke="#dfcaa5" stroke-width="2"/>
+  <g class="body">
+    <circle cx="112" cy="128" r="82"/>
+    <circle cx="478" cy="116" r="55"/>
+  </g>
+  <circle cx="112" cy="128" r="24" fill="#fff6e5" stroke="#977e5b"/>
+  <circle cx="478" cy="116" r="24" fill="#fff6e5" stroke="#977e5b"/>
+  <circle cx="112" cy="128" r="16" class="steel"/>
+  <circle cx="478" cy="116" r="16" class="steel"/>
+  <!-- Each path runs continuously from the drum to its pair of tie-off holes.
+       Separate the two groove depths in plan so both full turns remain visible. -->
+  <defs>
+    <path id="run-b" d="M805 112 Q763 101 735 101 H684
+      C638 101 524 158 478 158
+      a42 42 0 1 1 0 -84 a42 42 0 1 1 0 84
+      C365 158 225 158 112 158
+      a30 30 0 1 1 0 -60 a30 30 0 1 1 0 60
+      Q93 158 84 146 Q57 112 49 85 L41 104"/>
+    <path id="run-a" d="M805 132 Q763 143 735 143 H684
+      C638 143 524 86 478 86
+      a30 30 0 1 0 0 60 a30 30 0 1 0 0 -60
+      C365 86 225 86 112 86
+      a42 42 0 1 0 0 84 a42 42 0 1 0 0 -84
+      Q76 86 60 118 L44 155 L55 172"/>
+    <g id="knot" stroke-linecap="round" fill="none">
+      <path id="pair" d="M-4 -6Q0 0 -4 6M4 -6Q8 0 4 6"/>
+      <path d="M-4 -6Q3 -9 4 -6M-4 6Q3 9 4 6L5 12" stroke="currentColor" stroke-width="4"/>
+      <use href="#pair" stroke="#fff8ea" stroke-width="7"/>
+      <use href="#pair" stroke="currentColor" stroke-width="4.3"/>
+    </g>
+  </defs>
+  <use href="#run-b" class="b"/>
+  <use href="#run-a" fill="none" stroke="#fff8ea" stroke-width="7.5" stroke-linejoin="round"/>
+  <use href="#run-a" class="a"/>
+  <g fill="#006bd9">
+    <path d="M236 86l19-9v18Z M154 121l-6 14h12Z M508 109l-6 14h12Z"/>
+    <circle cx="44" cy="155" r="5"/><circle cx="55" cy="172" r="5"/>
+  </g>
+  <g fill="#d9322b">
+    <path d="M236 158l19-9v18Z M142 135l-6-14h12Z M520 123l-6-14h12Z"/>
+    <circle cx="49" cy="85" r="5"/><circle cx="41" cy="104" r="5"/>
+  </g>
+  <path class="a" d="M55 172L56 141" style="stroke-width:4"/>
+  <path class="b" d="M41 104L48 101" style="stroke-width:4"/>
+  <use href="#knot" transform="translate(52 137) rotate(-70)" color="#006bd9"/>
+  <use href="#knot" transform="translate(55 101) rotate(68)" color="#d9322b"/>
+  <g font-weight="bold" text-anchor="middle">
+    <text x="314" y="73" style="fill:#005bb9">A</text>
+    <text x="314" y="184" style="fill:#bf2822">B</text>
+  </g>
+  <circle cx="698" cy="122" r="35" fill="#d7e0e7" fill-opacity=".42" stroke="#64798a" stroke-width="2"/>
+  <circle cx="698" cy="122" r="14" class="steel"/>
+  <path d="M688 122h20M698 112v20" stroke="#405261" stroke-width="4"/>
+  <circle cx="839" cy="122" r="39" fill="#e2a224" stroke="#b3780b" stroke-width="2"/>
+  <circle cx="839" cy="122" r="23" fill="#a76a04"/>
+  <path d="M799 122h80" stroke="#fff0c5" stroke-width="7"/>
+  <path d="M602 133v42" stroke="#526b7e" stroke-width="1.5"/>
+  <text x="602" y="197" text-anchor="middle">Cross here</text>
+  <path d="M24 220h872M475 238v150" stroke="#cdd9e1" stroke-width="2"/>
+  <text x="250" y="254" text-anchor="middle" class="label">Grooves · side view</text>
+  <g class="body">
+    <path d="M51 275h64v14h-12v16h12v24h-12v16h12v13H51v-13h12v-16H51v-24h12v-16H51Z"/>
+    <path transform="translate(320 0)" d="M51 275h64v14h-12v16h12v24h-12v16h12v13H51v-13h12v-16H51v-24h12v-16H51Z"/>
+  </g>
+  <path d="M63 297H383" class="a"/>
+  <path d="M63 337H383" class="b"/>
+  <text x="245" y="288" class="label" text-anchor="middle" style="fill:#005bb9">A · upper</text>
+  <text x="245" y="359" class="label" text-anchor="middle" style="fill:#bf2822">B · lower</text>
+  <text x="83" y="388" text-anchor="middle">Motor</text>
+  <text x="403" y="388" text-anchor="middle">Knee</text>
+  <text x="696" y="254" text-anchor="middle" class="label">Clamp · looking from the knee</text>
+  <path class="body" d="M555 342H837v19H555Z"/>
+  <rect x="681" y="286" width="30" height="73" class="steel"/>
+  <path d="M647 300v-8a49 22 0 0 1 98 0v8Z" class="steel"/>
+  <rect x="581" y="300" width="230" height="14" rx="3" class="steel"/>
+  <circle cx="625" cy="328" r="13" fill="#d9322b"/>
+  <circle cx="767" cy="328" r="13" fill="#006bd9"/>
+  <g fill="white" font-weight="bold" text-anchor="middle">
+    <text x="625" y="334" style="fill:white;font-size:16px">B</text>
+    <text x="767" y="334" style="fill:white;font-size:16px">A</text>
+  </g>
+  <text x="696" y="388" text-anchor="middle">Both strands under the washer</text>
+</svg>

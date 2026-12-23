@@ -1,0 +1,38 @@
+Perfect Leg
+Copyright (c) 2026 Nikolay Tyulkin
+
+Hardware design
+---------------
+The original mechanical designs for the legs, test stand and assembly
+tools are licensed under the CERN Open Hardware Licence Version 2 -
+Weakly Reciprocal (CERN-OHL-W-2.0).
+
+    STEP Files/     CAD assemblies
+    STL Files/      Individual parts
+    3D Printing/    3MF print projects
+
+Full terms in LICENSES/CERN-OHL-W-2.0.txt
+User guide in LICENSES/CERN-OHL-W-2.0-guide.pdf
+
+Documentation and media
+-----------------------
+The original documentation and media are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). This covers the
+root README.md and the following files in the hardware directory and
+its subdirectories.
+
+    *.md            Guides and parts lists
+    BOM.csv         Bill of materials
+    *.svg, *.png    Diagrams, photographs and renders
+    *.gif           Assembly animations and motion demonstrations
+
+Full terms in LICENSES/CC-BY-SA-4.0.txt
+
+Third-party material
+--------------------
+Third-party content, including any supplier CAD models and slicer
+profiles, remains subject to its own terms. These licenses grant no
+rights in third-party trademarks. The license texts and CERN user
+guide retain their original terms.
+
+See NOTICE for attribution, warranty information and hardware changes.

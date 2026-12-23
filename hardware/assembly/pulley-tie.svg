@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350" role="img" aria-labelledby="title desc">
+  <title id="title">Motor pulley tie-off at 511 ticks, viewed from above</title>
+  <desc id="desc">With the knee to the right and the alignment triangles on the left, blue A goes to the lower pair of holes. Red B goes to the upper pair. Go down through hole 1 and return through hole 2 on each side. Tie the tail to its own strand near hole 1 with a double knot. There are two double knots in total.</desc>
+  <style>
+    text {font-family:Arial,sans-serif;font-size:18px;fill:#21384a}
+    .cord {fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+    .pin {fill:#fff;stroke-width:3}
+    .num {text-anchor:middle;font-weight:bold;font-size:16px}
+  </style>
+  <rect width="920" height="350" rx="12" fill="#f3f6f9"/>
+  <path d="M460 20v266M24 298h872" fill="none" stroke="#cdd9e1" stroke-width="2"/>
+  <defs>
+    <g id="motor">
+      <circle r="116" fill="#efdbb8" stroke="#977e5b" stroke-width="2"/>
+      <circle r="75" fill="#fff6e5" stroke="#b39e7e" stroke-width="1.5"/>
+      <circle r="39" fill="#efdbb8" stroke="#977e5b" stroke-width="1.5"/>
+      <circle r="17" fill="#d7e0e7" stroke="#64798a" stroke-width="2"/>
+      <path d="M-11 0h22M0 -11v22" stroke="#405261" stroke-width="4"/>
+      <path d="M-136 0l15-7v14ZM-113 -7l13 7-13 7Z" fill="#354957"/>
+      <g fill="#826d50">
+        <circle cx="-99" cy="-38" r="7"/>
+        <circle cx="-79" cy="-70" r="7"/>
+        <circle cx="-99" cy="38" r="7"/>
+        <circle cx="-79" cy="70" r="7"/>
+      </g>
+      <text x="163" y="6" text-anchor="middle">Knee →</text>
+    </g>
+    <!-- The two bands cross the standing part. Their back halves run underneath. -->
+    <g id="tie" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-6 10C-13 9 -14 -11 -7 -12L5 -12C13 -12 12 11 6 11Z" fill="none" stroke-width="6" stroke="currentColor"/>
+      <path d="M-12 0H12" stroke="currentColor" stroke-width="6"/>
+      <path id="turns" d="M-7 12Q-2 0 -7 -12M5 12Q10 0 5 -12M6 11Q10 14 10 20" />
+      <use href="#turns" stroke="#fff9ed" stroke-width="9"/>
+      <use href="#turns" stroke="currentColor" stroke-width="5.5"/>
+    </g>
+  </defs>
+  <g font-weight="bold" text-anchor="middle">
+    <text x="230" y="33" style="fill:#005bb9">A · upper groove</text>
+    <text x="690" y="33" style="fill:#bf2822">B · lower groove</text>
+  </g>
+  <g transform="translate(203 167)">
+    <use href="#motor"/>
+    <g stroke="#006bd9">
+      <path class="cord" d="M192 -52H0a52 52 0 1 0 0 104a52 52 0 1 0 0 -104Q-39 -52 -62 -22L-99 38"/>
+      <path class="cord" d="M-99 38L-79 70" stroke-dasharray="3 8"/>
+      <path class="cord" d="M-79 70Q-76 44 -76 20"/>
+      <g transform="translate(-82.3 11) rotate(-58.33) scale(.9)" stroke="none" color="#006bd9"><use href="#tie"/></g>
+      <circle class="pin" cx="-99" cy="38" r="11"/>
+      <circle class="pin" cx="-79" cy="70" r="11"/>
+    </g>
+    <path d="M133 -52l18-10v20ZM52 0l-10 17h20Z" fill="#006bd9"/>
+    <text x="-99" y="44" class="num">1</text>
+    <text x="-79" y="76" class="num">2</text>
+  </g>
+  <g transform="translate(663 167)">
+    <use href="#motor"/>
+    <g stroke="#d9322b">
+      <path class="cord" d="M192 52H0a52 52 0 1 1 0 -104a52 52 0 1 1 0 104Q-47 52 -57 12L-79 -70"/>
+      <path class="cord" d="M-79 -70L-99 -38" stroke-dasharray="3 8"/>
+      <path class="cord" d="M-99 -38Q-86 -50 -80 -44"/>
+      <g transform="translate(-70 -36.5) rotate(75) scale(.86)" stroke="none" color="#d9322b"><use href="#tie"/></g>
+      <circle class="pin" cx="-79" cy="-70" r="11"/>
+      <circle class="pin" cx="-99" cy="-38" r="11"/>
+    </g>
+    <path d="M133 52l18-10v20ZM52 0l-10-17h20Z" fill="#d9322b"/>
+    <text x="-79" y="-64" class="num">1</text>
+    <text x="-99" y="-32" class="num">2</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="150" y="331">1 · Feed down</text>
+    <text x="357" y="331">2 · Bring back up</text>
+    <text x="678" y="331" font-weight="bold">Two double knots · one per strand</text>
+  </g>
+</svg>
