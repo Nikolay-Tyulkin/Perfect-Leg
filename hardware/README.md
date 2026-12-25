@@ -84,12 +84,8 @@ with the base and holder.
 - For mass calculations, use the measured **154 g** per assembled leg.
   The STEP exports assign steel to printed parts, so a CAD mass estimate
   using the imported densities will be incorrect.
-- Some STEP readers show the source bodies for the mirrored left-side
-  parts. If a spare right-hand housing or bracket appears away from the
-  leg, check the children of ICR-013 L and ICR-015 L. The renders show
-  the mirrored parts only.
-- Each leg has 20 heat-set inserts. The tool view also contains the
-  fixture’s four inserts.
-- The tool view omits part of the leg. Its render hides loose hardware
-  from the missing housing. The [assembly guide](ASSEMBLY.md) adds the
+- Each complete leg has 20 heat-set inserts. The tool view omits the
+  upper servo housing and its fasteners, leaving 16 inserts in the
+  partial leg and four in the fixture.
+- The [assembly guide](ASSEMBLY.md) adds the
   Ø0.35 mm Dyneema runs and the Ø5.5 × 17 mm pawl spring to the rigid CAD parts.
